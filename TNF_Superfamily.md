@@ -5,7 +5,8 @@ Most of the TNF superfamily members possess intracellular death domains (DD), an
 
 
 
-# Table 1: Members of the tumor necrosis factor superfamily (Croft & Siegel, 2017)
+# Table 1
+# Members of the tumor necrosis factor superfamily (Croft & Siegel, 2017)
 
 | Ligand Name (Alternative Names) | Ligand Expression | Receptor Name (Alternative Names) | Receptor Expression |
 |---|---|---|---|
@@ -30,7 +31,8 @@ Most of the TNF superfamily members possess intracellular death domains (DD), an
 | EDA-A2 | Skin | XEDAR (TNFRSF27) | Ectodermal derivative, embryonic hair follicles |
 
 
-# Table.2: Cell death genes and Mutant Phenotypes (Mistry & Kaplan, 2016)
+# Table.2
+# Cell death genes and Mutant Phenotypes (Mistry & Kaplan, 2016)
 
 | Gene | Encoded Protein | Cell Death Pathway | Mutant Phenotype |
 |---|---|---|---|
@@ -64,7 +66,7 @@ Dostert, C., Grusdat, M., Letellier, E., & Brenner, D. (2019). The TNF family of
 
 Kiraz, Y., Adan, A., Kartal Yandim, M., & Baran, Y. (2016). Major apoptotic mechanisms and genes involved in apoptosis. Tumor Biology, 37, 8471-8486.
 
-Mistry, P., & Kaplan, M. J. (2016). Cell death in the pathogenesis of systemic lupus erythematosus and lupus nephritis. Clinical Immunology, 185, 59–73. https://doi.org/10.1016/j.clim.2016.08.010
+Mistry, P., & Kaplan, M. J. (2016). Cell death in the pathogenesis of systemic lupus erythematosus and lupus nephritis. Clinical Immunology, 185, 59–73.
 
 Vanamee, É. S., & Faustman, D. L. (2018). Structural principles of tumor necrosis factor superfamily signaling. Science signaling, 11(511), 4910.
 
