@@ -3,7 +3,9 @@ The TNF superfamily of cytokines comprises 19 ligands, while the TNF receptor su
 Most of the TNF superfamily members possess intracellular death domains (DD), and are known as cell death receptors. They are critically important in mediating apoptosis and immune regulation. Among these the FAS receptor and its ligand (FASL), plays pivotal role in maintaining lymphocytes homeostasis, eliminating autoreactive T cells and preventing tumor development. Fas and FasL interaction results in extrinsic pathway of apoptosis that is essential for removal of infected or transformed cells. This mechanism is generally used by immune cells to avoid diseases and cancer development (Kiraz et al., 2016).
 
 
-# Members of the tumor necrosis factor superfamily (Croft & Siegel, 2017)
+
+
+# Table 1: Members of the tumor necrosis factor superfamily (Croft & Siegel, 2017)
 
 | Ligand Name (Alternative Names) | Ligand Expression | Receptor Name (Alternative Names) | Receptor Expression |
 |---|---|---|---|
@@ -28,9 +30,28 @@ Most of the TNF superfamily members possess intracellular death domains (DD), an
 | EDA-A2 | Skin | XEDAR (TNFRSF27) | Ectodermal derivative, embryonic hair follicles |
 
 
+# Table.2: Cell death genes and Mutant Phenotypes (Mistry & Kaplan, 2016)
 
-
-
+| Gene | Encoded Protein | Cell Death Pathway | Mutant Phenotype |
+|---|---|---|---|
+| *FAS* or *FASLG* | Fas or FasL | Apoptosis | Lymphadenopathy, splenomegaly, autoantibody, hypergammaglobulinemia, glomerulonephritis |
+| *BCL2* | Bcl-2 | Apoptosis | Prolonged antibody response, ANA, immune complex deposition, renal disease |
+| *BCL2L11* | Bim | Apoptosis | Splenomegaly, lymphadenopathy, glomerular damage, interglomerular proliferation |
+| *TNFSF13B* | BAFF | Apoptosis | Expansion of mature B cells and effector T cells, anti-DNA, glomerular deposition |
+| *TNFRSF13B* | TACI | Apoptosis | Deleting TACI in B cells prevents BAFF-induced kidney disease but TACI−/− mice develop fatal glomerulonephritis |
+| *PTEN* | PTEN | Apoptosis | Anti-DNA, ANA, glomerular IgG deposition |
+| *TP53* | P53 | Apoptosis | Glomerulonephritis with depletion of splenic Treg cells |
+| *TYRO3/AXL/MERTK* (TAM) | Tyro3, Axl, Mer | Apoptosis | Hyperproliferation of B and T cells, anti-DNA, kidney infiltrates of B and T cells, glomerular IgG deposition |
+| *SR-A/MARCO* | SR-A/MARCO | Apoptosis | Anti-DNA and ANA |
+| *SAA1* | SAP | Apoptosis and necrosis | Anti-DNA, inefficient degradation of long chromatin, glomerulonephritis |
+| *PTX3* | PTX3 | Apoptosis | Autoimmune lung disease |
+| *DNASE1L3* | DNASE1L3 | Apoptosis | Anti-DNA, ANA, splenomegaly, glomerular IgG deposition, glomerulonephritis |
+| *MBL2* | MBL | Apoptosis and necrosis | Nephritis |
+| *C1QA* | C1q | Apoptosis and necrosis | Decreased survival, autoantibody formation, glomerulonephritis, glomerular apoptotic cell bodies |
+| *CYBB* | NOX2 | NETosis, LAP | Splenomegaly, ANA, proteinuria, renal pathology |
+| *DNASE1* | DNase 1 | Apoptosis, necrosis and NETosis | ANA, glomerular immune complex deposition, glomerulonephritis |
+| *CYBB and RUBCN* | NOX2 and rubicon | LAP | Proinflammatory cytokines, IFN signature, ANA, anti-DNA, immune complex deposition, renal damage |
+| *TIM4* | TIM4 | LAP | Anti-DNA, hyper-active lymphocytes, impaired uptake and clearance of dying cells |
 
 
 
@@ -42,6 +63,8 @@ Croft, M., & Siegel, R. M. (2017). Beyond TNF: TNF superfamily cytokines as targ
 Dostert, C., Grusdat, M., Letellier, E., & Brenner, D. (2019). The TNF family of ligands and receptors: communication modules in the immune system and beyond. Physiological reviews, 99(1), 115-160.
 
 Kiraz, Y., Adan, A., Kartal Yandim, M., & Baran, Y. (2016). Major apoptotic mechanisms and genes involved in apoptosis. Tumor Biology, 37, 8471-8486.
+
+Mistry, P., & Kaplan, M. J. (2016). Cell death in the pathogenesis of systemic lupus erythematosus and lupus nephritis. Clinical Immunology, 185, 59–73. https://doi.org/10.1016/j.clim.2016.08.010
 
 Vanamee, É. S., & Faustman, D. L. (2018). Structural principles of tumor necrosis factor superfamily signaling. Science signaling, 11(511), 4910.
 
