@@ -20,10 +20,8 @@ The G112S variant was identified as the most deleterious variant among all varia
 LEGEND
 <div align="left">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Pathogenicity%20score%20threshold%20(1).png" width="400">
-  <br>
-  <b>Legend</b>
 </div>
-.
+
 
 .
 
@@ -64,4 +62,5 @@ LEGEND
 </div>
 
 
-.
+
+
