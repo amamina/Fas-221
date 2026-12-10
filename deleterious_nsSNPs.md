@@ -13,7 +13,11 @@ Total of 392 variants were subjected to pathogenicity analysis using 12 in silic
 
 
 The G112S variant was identified as the most deleterious variant among all variants. This prediction was supported by 12 in silico tools, all of which classified it as damaging marking it as potential pathogenic variant. Variants such as C101Y, C119Y, C119S and C127G were predicted to be deleterious by 11 tools suggesting a high probability of functional disruption in protein. A consensus-based approach was used to extract 83 potential variants out of 392 for further evaluations.
+.
 
+
+
+.
 <div align="left">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Pathogenicity%20score%20threshold%20(1).png" width="400">
   <br>
@@ -21,13 +25,40 @@ The G112S variant was identified as the most deleterious variant among all varia
 </div>
 .
 
-
-
 .
 
 <div align="center">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_01.png" width="900">
 </div>
 
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_02.png" width="900">
+</div>
 
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_03.png" width="900">
+</div>
 
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutation_04.png" width="900">
+</div>
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutation_05.png" width="900">
+</div>
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_06.png" width="900">
+</div>
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_07.png" width="900">
+</div>
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_08.png" width="900">
+</div>
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_09.png.png" width="900">
+</div>
