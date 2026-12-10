@@ -12,11 +12,10 @@ The variants data for FAS gene was retrieved from the Ensembl genome browser. Th
 
 <p align="center">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/plots/Total%20variants%20of%20FAS%20reported%20in%20Ensembl.png"
-       alt="Total variants in FAS-221 Ensembl reported"
+       alt="Total variants in FAS-221 reported by Ensembl"
        width="600">
+<br>
+  <b>Total variants in FAS-221 reported by Ensembl v.113</b>
 </p>
-
-
-
 
 
