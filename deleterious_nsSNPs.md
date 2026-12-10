@@ -8,3 +8,15 @@ The G112S variant was identified as the most deleterious variant among all varia
   <br>
   <b>Distribution and percentage pathogenicity of FAS gene variants across tools</b>
 </div>
+
+
+.
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Pathogenicity%20score%20threshold%20(1).png" width="300">
+  <br>
+  <b>Distribution and percentage pathogenicity of FAS gene variants across tools</b>
+</div>
+
+
+https://github.com/amamina/Fas-221/blob/main/Results/Figures/Pathogenicity%20score%20threshold%20(1).png
