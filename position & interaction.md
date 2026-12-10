@@ -14,6 +14,8 @@ PROSITE (Sigrist et al., 2013) tool was used to analyze the FAS and FSALG famili
 
 
 ***Interaction analysis***
+
+
 **1. Protein-Protein interaction**
 PPI analysis was performed using GeneMANIA (Warde-Farley et al., 2010). It provided the best interacting genes with FAS and FASLG. This analysis helped to further explore the effects of FAS/FALG mutations on neighboring genes that also participate in apoptotic signaling pathway.
 
