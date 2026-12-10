@@ -13,11 +13,11 @@ Total of 392 variants were subjected to pathogenicity analysis using 12 in silic
 
 
 The G112S variant was identified as the most deleterious variant among all variants. This prediction was supported by 12 in silico tools, all of which classified it as damaging marking it as potential pathogenic variant. Variants such as C101Y, C119Y, C119S and C127G were predicted to be deleterious by 11 tools suggesting a high probability of functional disruption in protein. A consensus-based approach was used to extract 83 potential variants out of 392 for further evaluations.
-.
 
 
 
-.
+
+LEGEND
 <div align="left">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Pathogenicity%20score%20threshold%20(1).png" width="400">
   <br>
