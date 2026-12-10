@@ -8,7 +8,7 @@ Total of 392 variants were subjected to pathogenicity analysis using 12 in silic
   <br>
   <b>Distribution and percentage pathogenicity of FAS gene variants across tools</b>
 </div>
-</div>
+
 
 
 
@@ -18,6 +18,15 @@ The G112S variant was identified as the most deleterious variant among all varia
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Pathogenicity%20score%20threshold%20(1).png" width="400">
   <br>
   <b>Legend</b>
+</div>
+.
+
+
+
+.
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_01.png" width="900">
 </div>
 
 
