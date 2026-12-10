@@ -60,5 +60,8 @@ The G112S variant was identified as the most deleterious variant among all varia
 </div>
 
 <div align="center">
-  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_09.png.png" width="900">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_09.png" width="900">
 </div>
+
+
+.
