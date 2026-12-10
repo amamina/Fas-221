@@ -8,9 +8,10 @@ Total of 392 variants were subjected to pathogenicity analysis using 12 in silic
   <br>
   <b>Distribution and percentage pathogenicity of FAS gene variants across tools</b>
 </div>
+</div>
 
 
-.
+
 The G112S variant was identified as the most deleterious variant among all variants. This prediction was supported by 12 in silico tools, all of which classified it as damaging marking it as potential pathogenic variant. Variants such as C101Y, C119Y, C119S and C127G were predicted to be deleterious by 11 tools suggesting a high probability of functional disruption in protein. A consensus-based approach was used to extract 83 potential variants out of 392 for further evaluations.
 
 <div align="left">
