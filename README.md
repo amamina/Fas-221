@@ -1,7 +1,9 @@
 # Fas-221
 Evaluation of potential mutations in FAS gene to understand their involvement in immuno-inflammatory disorder and cancer.
+--------------------------------------------------------------------------------------------------------------------------------------------------
 
-**MOTIVATION OF THE STUDY**:
+**MOTIVATION OF THE STUDY**
+
 Immune system dysregulation is a critical factor in the onset and progression of various severe pathologies. Dysfunctional lymphocytes can compromise immune responses, triggering excessive autoreactivity and leading to a spectrum of autoimmune diseases. Although immune-related diseases often arise from multifactorial etiologies, defects in the apoptotic pathway—particularly the extrinsic pathway—have been strongly implicated. 
 
 The Fas and FasL signaling system are important for immune homeostasis, especially by regulating negative selection during the immune system’s development and ensuring deletion of autoreactive T cells. This mechanism contributes to central tolerance within thymus, and peripheral tolerance in rest of body. Furthermore this system helps to regulate the number of activated lymphocyte after pathogenic infections, removes autoreactive B cells, monitors the cytotoxic activity of NK cells and CD8 T cells, activates macrophages and regulates myeloid suppressor cells (Volpe et al., 2016) Fas/FasLG are members of Tumor necrosis factor (TNF) superfamily which is a large group of transmembrane proteins that play key roles in inflammation, cell proliferation, survival and cell death. Modulating their signaling pathways, either through stimulation or inhibition, holds therapeutic potential for treating infections, autoimmune diseases and cancer (Vanamee & Faustman, 2018). 
