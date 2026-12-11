@@ -11,16 +11,16 @@ Through stability analysis and Mutpred2 ( >0.45) predictions, a total of 48 vari
 CDD is a web server used to observe the location of conserved protein domains, motifs and other functional sites (Yang et al., 2020). Through CDD we observed FAS gene death domain and ligand binding domain to analyze conserved positions in the sequence.
 
 Result:
-NCBI conserved domain analysis revealed that 19 of these 30 variants were located in the highly conserved domain cd10579 (ligand binding region) while the remaining variants were in the conserved death domain ; cd08316 (death domain) (Table 4.4). Position C59 was identified as conserved in the CRD1 region of FAS protein.
+NCBI conserved domain analysis revealed that 19 of these 30 variants were located in the highly conserved domain cd10579 (ligand binding region) while the remaining variants were in the conserved death domain ; cd08316 (death domain). Position C59 was identified as conserved in the CRD1 region of FAS protein.
 
-**3.MusiteDeep**
+**3. MusiteDeep**
 Potential variants positions were further analyzed to determine if they are involved in post translational modifications (PTMs). For this purpose we used MusiteDeep. It is a web based server that works on deep learning models to predict and visualize PTM sites in proteins (Wang et al., 2020)
 
 Result:
 MusiteDeep was used to analyze the post translational modifications of these variants with a default threshold of 0.5. The PTM results were not significant enough to support any evaluation so further PTM analysis was made through PROSITE tool
 
 **4. PROSITE**
-PROSITE (Sigrist et al., 2013) tool was used to analyze the FAS and FSALG families, domains and other functional sites. It provides analysis results by integrating ProRule, which is a collection of rules that enhance the prediction power by suggesting functionally critical amino acids (Sigrist et al., 2005).
+PROSITE (Sigrist et al., 2013) tool was used to analyze the FAS and FSALG families, domains and other functional sites. It provides analysis results by integrating ProRule, which is a collection of rules that enhance the prediction power by suggesting functionally critical amino acids.
 
 Result:
 PROSITE analysis revealed one of the most important PTM in FAS protein: disulfide bonds that are involved in maintaining conserved structure of death inducing proteins, especially in their extra cellular domains that are enriched with cysteine moieties. The results predicted the six disulfide bonds in ECD of the death receptor: C104→C119, C85→101, C107→127, C129→143, C146→157 and C149→165.
@@ -38,7 +38,7 @@ PPI analysis using GeneMANIA identified closely related genes to FAS, including 
 **2. Protein-ligand interaction**
 PLI analysis was performed on COACH web server that make predictions by two methods, structure based algorithm (TM-SITE) and sequence specific alignment (S-SITE) (Yang et al., 2013). FAS and FASLG gene sequence was provided as input query.
 Protein ligand interaction
-To analyze ligands interaction in FAS gene COACH server was used, which predicted top ligand interacting position in FAS gene. The ligand predicted was Zn with highest c-score and cluster size (Table 4.5). This provided more reliability for the selected variants C85, C119 and C127 in ECD of the gene.
+To analyze ligands interaction in FAS gene COACH server was used, which predicted top ligand interacting position in FAS gene. The ligand predicted was Zn with highest c-score and cluster size (Table). This provided more reliability for the selected variants C85, C119 and C127 in ECD of the gene.
 
 ### Predicted Ligand-Binding Sites
 
@@ -65,3 +65,16 @@ To analyze ligands interaction in FAS gene COACH server was used, which predicte
 | 0.16 | 3 | ZN (3) | 59, 63, 73, 82, 85, 101 | — |
 
 
+
+
+
+
+References:
+
+
+1. Sigrist, C. J., de Castro, E., Cerutti, L., Cuche, B. A., Hulo, N., Bridge, A.,…Xenarios, I. (2013). New and continuing developments at PROSITE. Nucleic Acids Res, 41, D344-347.
+2. Wang, D., Liu, D., Yuchi, J., He, F., Jiang, Y., Cai, S.,…Xu, D. (2020). MusiteDeep: a deep-learning based webserver for protein post-translational modification site prediction and visualization. Nucleic Acids Res, 48(1), 140-146.
+3. Warde-Farley, D., Donaldson, S. L., Comes, O., Zuberi, K., Badrawi, R., Chao, P.,…Morris, Q. (2010). The GeneMANIA prediction server: biological network integration for gene prioritization and predicting gene function. Nucleic Acids Res, 38(Web Server issue), 214-220.
+4. Yang, M., Derbyshire, M. K., Yamashita, R. A., & Marchler‐Bauer, A. (2020). NCBI's conserved domain database and tools for protein domain analysis. Current protocols in bioinformatics, 69(1), e90.
+5. Yang, J., Roy, A., & Zhang, Y. (2013). Protein–ligand binding site recognition using complementary binding-specific substructure comparison and sequence profile alignment. Bioinformatics, 29(20), 2588-2595.
+6. Yariv, B., Yariv, E., Kessel, A., Masrati, G., Chorin, A. B., Martz, E.,…Ben‐Tal, N. (2023). Using evolutionary data to make sense of macromolecules with a “face‐lifted” ConSurf. Protein Science, 32(3), 4582.
