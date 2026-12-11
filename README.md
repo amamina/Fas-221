@@ -2,7 +2,7 @@
 Evaluation of potential mutations in FAS gene to understand their involvement in immuno-inflammatory disorder and cancer.
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
-**MOTIVATION OF THE STUDY**
+**MOTIVATION OF THE STUDY**:
 
 Immune system dysregulation is a critical factor in the onset and progression of various severe pathologies. Dysfunctional lymphocytes can compromise immune responses, triggering excessive autoreactivity and leading to a spectrum of autoimmune diseases. Although immune-related diseases often arise from multifactorial etiologies, defects in the apoptotic pathway—particularly the extrinsic pathway—have been strongly implicated. 
 
