@@ -14,8 +14,13 @@ Among all gene mutations, single nucleotide variants (SNVs) are the most basic a
 
 <div align="center">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Abundance%20of%20SNVs.png" width="350">
+<br>
+  <b>Abundance of SNVs in genome
+(Adapted from Ensembl Genome Browser v.113)</b>
 </div>
 
+Abundance of SNVs in genome
+(Adapted from Ensembl Genome Browser v.113)
 **OBJECTIVES**:
 
 
