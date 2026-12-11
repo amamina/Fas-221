@@ -56,8 +56,12 @@ SWISS-MODEL works on homology modeling to predict mutant structures of proteins 
 </div>
 
 
+
+
 **RESULTS**:
 A total of 11,386 variants were identified, including 392 missense variants, 35 frameshift variants, 31 splice acceptor variants, 37 splice donor variant, 149 synonymous variants, 16 stop-gained, 2 stop lost variants, and a large number of low impact variants [ Check Results/plots/Total variants of FAS reported in Ensembl.png]. All the 392 missense variants were subjected to pathogenicity analysis using 12 in silico tools to predict their functional impact on the gene  
+
+
 
 
 <div align="center">
