@@ -116,11 +116,20 @@ For this purpose SWISS-MODEL was used to generate mutant models with best model 
 
 
 
+
 **Conclusion**:
+
+
+
+
 In the light of comprehensive computational analysis it can be concluded that mutations in cell death associated genes FAS and FASLG may contribute to immune-inflammatory disease. Potential missense mutations in conserved regions of their transcripts are pathogenic in nature and may play a role in immune cells proliferation and disease pathogenesis. Studies on FAS and FASLG mutations could provide a better understanding of immune system disorders and pave the way for targeted therapeutics to restore apoptotic homeostasis in immune cells.
 
 
+
+
 **References**:
+
+
 
 1. Capriotti, E., Fariselli, P., & Casadio, R. (2005). I-Mutant2.0: predicting stability changes upon mutation from the protein sequence or structure. Nucleic Acids Res, 33, 306-310.
 2. Cheng, J., Randall, A., & Baldi, P. (2006). Prediction of protein stability changes for single‐site mutations using support vector machines. Proteins: Structure, Function, and Bioinformatics, 62(4), 1125-1132.
@@ -133,6 +142,8 @@ In the light of comprehensive computational analysis it can be concluded that mu
 9. Volpe, E., Sambucci, M., Battistini, L., & Borsellino, G. (2016). Fas–fas ligand: Checkpoint of t cell functions in multiple sclerosis. Frontiers in immunology, 7, 382.
 10. Waterhouse, A., Bertoni, M., Bienert, S., Studer, G., Tauriello, G., Gumienny, R.,…Schwede, T. (2018). SWISS-MODEL: homology modelling of protein structures and complexes. Nucleic Acids Res, 46(1), 296-303.
 11. Yariv, B., Yariv, E., Kessel, A., Masrati, G., Chorin, A. B., Martz, E.,…Ben‐Tal, N. (2023). Using evolutionary data to make sense of macromolecules with a “face‐lifted” ConSurf. Protein Science, 32(3), 4582.
+
+
 
 **Author**
 Amina Ayub.
