@@ -13,3 +13,11 @@ Annotation score of 5/5 in UniProt under identifier P25445-1.
 Its CCDS ID is CCDS7393 and RefSeq match is NM_000043.6.
 
 Among the 61 reported transcripts for FAS gene, FAS-221 was the only transcript flagged by MANE Select along with 4 additional tags, 
+
+
+
+References:
+
+1. Pozo, F., Rodriguez, J. M., Vázquez, J., & Tress, M. L. (2022). Clinical variant interpretation and biologically relevant reference transcripts. NPJ Genom Med, 7(1), 59.
+2.  Reyes, A., & Huber, W. (2018). Alternative start and termination sites of transcription drive most transcript isoform differences across human tissues. Nucleic Acids Res, 46(2), 582-592.
+
