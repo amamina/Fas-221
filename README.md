@@ -79,13 +79,16 @@ All the 392 missense variants were subjected to pathogenicity analysis using 12 
 Check [Comprehensive in silico prediction of FAS gene missense mutations Result of 392 missense mutations: https://github.com/amamina/Fas-221/blob/main/04_deleterious_nsSNPs.md]
 
 
-Mutational landscape of FAS gene
-A comprehensive mutational landscape of the FAS gene was designed to explicate the positions and significance of variants. Its construction was based on the reults of 12 pathogenicity prediction tools, followed by consensus-based selection of most deleterius variants from a total of 392 variants. Additionally 62 pathogenic variants reported in ClinVar database were included to encourge further analysis of gene by visulizing mutation positions in the protein, the corresponding exon encoding them and mapping the mutations above the transcript (Figure 4.4).
+
+A comprehensive mutational landscape of the FAS gene was designed to explicate the positions and significance of variants. Its construction was based on the reults of 12 pathogenicity prediction tools, followed by consensus-based selection of most deleterius variants from a total of 392 variants. Additionally 62 pathogenic variants reported in ClinVar database were included to encourge further analysis of gene by visulizing mutation positions in the protein, the corresponding exon encoding them and mapping the mutations above the transcript.
 The landscape revealed the notable mutation hotspots ranging from frameshifts to missense variants. It directed that a particular variant is present in which domain of the transcript, and that domain is encoded by which exon, and that exon is composed of how many base pairs. This detailed view of variant location reveled that how these mutations affect or could affect protein functions, guiding us towards a more logical approach for further variants screening.
 
 <div align="center">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/FAS%20mutaions.png" width="600">
+<br>
+  <b>Mutational landscape of FAS gene</b>
 </div>
+
 
 A consensus based approach was applied to selectively screen variants most likely to have significant pathogenic impact on protein function. This approach led to the selection of 83 potential variants in FAS gene. To further analyze the variants selected after consensus based approach MutPred2 server was used. A total of 30 variants were reported with a high pathogenic score >0.45. Stability changes in the variants were analyzed using MUpro and I-Mutant. MUpro identified 82 variants with decreased stability, while I-Mutant showed 71 variants with decreased stability and 12 with increased stability but with low RI. A comprehensive approach was applied to screen potential variants based on results of structure alterations and stability analysis.
 
@@ -107,7 +110,10 @@ For this purpose SWISS-MODEL was used to generate mutant models with best model 
 
 <div align="center">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/disulfide%20bond.png" width="600">
+<br>
+  <b>SNPs structure analysis by UCSF chimera. (A) The wild type C85 protein (left) shows disulfide bond with C101, while the mutant Y85 (rs2133502994) (right) shows a loss of disulfide bond. (B) C119 wild type protein (left) shows disulfide bond with C104, while the mutant Y119 (rs2133513826) (right) shows a loss of disulfide bond. (C) The wild type C127 (left) shows disulfide bond with C107, while the mutant G127 (rs1848386782) (right) shows a loss of disulfide bond.</b>
 </div>
+
 
 
 **Conclusion**:
