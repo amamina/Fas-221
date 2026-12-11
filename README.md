@@ -13,7 +13,7 @@ Heterozygous mutations in FAS gene cause autoimmune lymphoproliferative syndrome
 Among all gene mutations, single nucleotide variants (SNVs) are the most basic and frequent polymorphisms in human, making up 90% of all genomic polymorphisms. SNPs can occur in both exonic and intronic regions of genes, if they occur in coding regions, they are referred as nonsynonymous SNPs (nsSNPs). These variants alter amino acids and effect gene products, resulting in altered phenotypes (Dabhi & Mistry, 2014). Within nsSNPs, missense variants are the most widely studied due to their direct effect on protein function and because various in silico tools can predict their deleterious effects.
 
 <div align="center">
-  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Abundance%20of%20SNVs.png" width="600">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/Abundance%20of%20SNVs.png" width="350">
 </div>
 
 
