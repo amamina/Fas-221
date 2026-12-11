@@ -8,7 +8,7 @@ Immune system dysregulation is a critical factor in the onset and progression of
 
 The Fas and FasL signaling system are important for immune homeostasis, especially by regulating negative selection during the immune system’s development and ensuring deletion of autoreactive T cells. This mechanism contributes to central tolerance within thymus, and peripheral tolerance in rest of body. Furthermore this system helps to regulate the number of activated lymphocyte after pathogenic infections, removes autoreactive B cells, monitors the cytotoxic activity of NK cells and CD8 T cells, activates macrophages and regulates myeloid suppressor cells (Volpe et al., 2016). Fas/FasLG are members of Tumor necrosis factor (TNF) superfamily which is a large group of transmembrane proteins that play key roles in inflammation, cell proliferation, survival and cell death. Modulating their signaling pathways, either through stimulation or inhibition. They holds therapeutic potential for treating infections, autoimmune diseases and cancer (Vanamee & Faustman, 2018). 
 
-Heterozygous mutations in FAS gene cause autoimmune lymphoproliferative syndrome (ALPS) in which patients develop nonmalignant lymphadenopathy and splenomegaly and exhibit higher CD4 and CD8 negative or double negative T-cells receptors (Price et al., 2014). Mutations causing FAS promotor polymorphism seem to contribute as risk factors for developing various clinical manifestations such as SLE, multiple sclerosis, rheumatoid arthritis, Hashimoto thyroiditis.[Check file 02_about FAS.md]
+Heterozygous mutations in FAS gene cause autoimmune lymphoproliferative syndrome (ALPS) in which patients develop nonmalignant lymphadenopathy and splenomegaly and exhibit higher CD4 and CD8 negative or double negative T-cells receptors (Price et al., 2014). Mutations causing FAS promotor polymorphism seem to contribute as risk factors for developing various clinical manifestations such as SLE, multiple sclerosis, rheumatoid arthritis, Hashimoto thyroiditis.[Check file: https://github.com/amamina/Fas-221/blob/main/02_about%20FAS.md]
 
 Among all gene mutations, single nucleotide variants (SNVs) are the most basic and frequent polymorphisms in human, making up 90% of all genomic polymorphisms. SNPs can occur in both exonic and intronic regions of genes, if they occur in coding regions, they are referred as nonsynonymous SNPs (nsSNPs). These variants alter amino acids and effect gene products, resulting in altered phenotypes (Dabhi & Mistry, 2014). Within nsSNPs, missense variants are the most widely studied due to their direct effect on protein function and because various in silico tools can predict their deleterious effects.
 
@@ -59,7 +59,7 @@ SWISS-MODEL works on homology modeling to predict mutant structures of proteins 
 
 
 **RESULTS**:
-A total of 11,386 variants were identified, including 392 missense variants, 35 frameshift variants, 31 splice acceptor variants, 37 splice donor variant, 149 synonymous variants, 16 stop-gained, 2 stop lost variants, and a large number of low impact variants [ Check Results/plots/Total variants of FAS reported in Ensembl.png]. All the 392 missense variants were subjected to pathogenicity analysis using 12 in silico tools to predict their functional impact on the gene  
+A total of 11,386 variants were identified, including 392 missense variants, 35 frameshift variants, 31 splice acceptor variants, 37 splice donor variant, 149 synonymous variants, 16 stop-gained, 2 stop lost variants, and a large number of low impact variants [Check Results/plots/Total variants of FAS reported in Ensembl: https://github.com/amamina/Fas-221/blob/main/Results/plots/Total%20variants%20of%20FAS%20reported%20in%20Ensembl.png]. All the 392 missense variants were subjected to pathogenicity analysis using 12 in silico tools to predict their functional impact on the gene  
 
 
 
@@ -68,7 +68,7 @@ A total of 11,386 variants were identified, including 392 missense variants, 35 
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/plots/percentage%20pathogenicityacross%20tools.png" width="600">
 </div>
 
-Check [Comprehensive in silico prediction of FAS gene missense mutations Result of 392 missense mutations: 04_deleterious_nsSNPs.md]
+Check [Comprehensive in silico prediction of FAS gene missense mutations Result of 392 missense mutations: https://github.com/amamina/Fas-221/blob/main/04_deleterious_nsSNPs.md]
 
 
 Mutational landscape of FAS gene
