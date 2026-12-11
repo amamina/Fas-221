@@ -5,6 +5,6 @@ These models were further verified by ERRAT and PROCHECK. Both the software appr
 
 
 <div align="center">
-  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/disulfide%20bond.png" width="600">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/disulfide%20bond.png" width="800">
 </div>
 
