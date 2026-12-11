@@ -50,15 +50,21 @@ For Protein-Protein interaction analysis was performed using GeneMANIA and for p
 
 SWISS-MODEL works on homology modeling to predict mutant structures of proteins (Waterhouse et al., 2018). Template selection was based on high sequence identity and GMQE value, and the model having highest GMQE was selected for further interpretations. Validation of the built mutant models was performed by PROCHECK and ERRAT. PROCHECK generates a 3D profile, which is compared to amino acid sequence of the protein, In a correct model, most residues will show high score. It provides Ramachandran plots where a core value of amino acid residues equal to or above 0.9 is considered an indicative of good quality model (Lüthy et al., 1992), whereas ERRAT score above 90% suggests a high quality model particularly for those models derived from homology modeling (Colovos & Yeates, 1993). UCSF Chimera was used for visual analysis of FAS and FASLG gene and their molecular structures.
 
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/flowsheet.png" width="600">
+</div>
+
+
 **RESULTS**:
 A total of 11,386 variants were identified, including 392 missense variants, 35 frameshift variants, 31 splice acceptor variants, 37 splice donor variant, 149 synonymous variants, 16 stop-gained, 2 stop lost variants, and a large number of low impact variants [ Check Results/plots/Total variants of FAS reported in Ensembl.png]. All the 392 missense variants were subjected to pathogenicity analysis using 12 in silico tools to predict their functional impact on the gene  
 
 
 <div align="center">
-  <img src="https://github.com/amamina/Fas-221/blob/main/Results/plots/percentage%20pathogenicityacross%20tools.png" width="300">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/plots/percentage%20pathogenicityacross%20tools.png" width="600">
 </div>
 
-
+Check [Comprehensive in silico prediction of FAS gene missense mutations Result of 392 missense mutations: 04_deleterious_nsSNPs.md]
 
 
 Mutational landscape of FAS gene
@@ -69,38 +75,46 @@ The landscape revealed the notable mutation hotspots ranging from frameshifts to
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/FAS%20mutaions.png" width="600">
 </div>
 
+A consensus based approach was applied to selectively screen variants most likely to have significant pathogenic impact on protein function. This approach led to the selection of 83 potential variants in FAS gene. To further analyze the variants selected after consensus based approach MutPred2 server was used. A total of 30 variants were reported with a high pathogenic score >0.45. Stability changes in the variants were analyzed using MUpro and I-Mutant. MUpro identified 82 variants with decreased stability, while I-Mutant showed 71 variants with decreased stability and 12 with increased stability but with low RI. A comprehensive approach was applied to screen potential variants based on results of structure alterations and stability analysis.
+
+Check [Results of MutPred2 analysis for structural alterations in FAS. MUpro and I-Mutant analysis for stability change: 05_stability & PTM.md]
+
+Through stability analysis and Mutpred2 ( >0.45) predictions, a total of 48 variants were selected, excluding those with score below the threshold as well as variants located in the signal peptide region (1-25 amino acid residues). The positions of these variants were analyzed by using ConSurf server. The results predicted that these variants were located at 30 positions across the protein, all of which founded to be highly conserved. Among these 21 positions (C101, C119, C127, C85, C135, C140, C149, C157, C165, C59, C63, C73, F134, E114, G112, R250, E272, M240, D260, I259, V245) showed a score of 9 on conservation scale. Six positions (E116, T125, I262, Q276, I310, V275) had a score of 8. And 2 positions (L242, N132) scored 7 on conservation scale. These conserved positions were further analyzed to screen the most potentially deleterious substitutions among these 48 predicted. NCBI conserved domain analysis revealed that 19 of these 30 variants were located in the highly conserved domain cd10579 (ligand binding region) while the remaining variants were in the conserved death domain ; cd08316 (death domain) (Table 4.4). Position C59 was identified as conserved in the CRD1 region of FAS protein.
+
+In the final selection among the six variants selected through PROSITE analysis, a total of three variants with posterior probabilities >0.5 for disulfide bond alteration were selected for mutant model predictions including C85Y (Pr. 0.43), C119Y (Pr. 0.52), C127G (Pr. 0.56).
+Out of 392 missense variants in FAS were evaluated using 12 in silico tools, highlighting the variant follwoing three variants as most deleterious and predicted to disrupt disulfide bond formation, leading to structural instability and loss of function: 
+1. C85Y (rs2133502994)
+2.  C119Y (rs2133513826),
+3.   C127G (rs1848386782)
+
+For this purpose SWISS-MODEL was used to generate mutant models with best model quality estimation (GMQE) values. Template P25445.1A was selected for all three substitutions in FAS gene. All the models achieved a GMQE of 0.78 with 99.7% sequence identity. These models were further verified by ERRAT and PROCHECK. 3D visualization and distance calculations for the wild type and mutant protein models were performed using UCSF Chimera 1.18.
+
+**In the wild type C85 model the disulfide bond distance was 2.03Å, while in the mutant model the bond was completely lost due to the substitution of an aromatic amino acid, tyrosine. In C119 wild type model, the SS bond distance was 2.01Å but was lost in the mutant model. Similarly in the C127 wild type model, the SS distance was 2.04Å, whereas mutant model showed a complete loss of SS bond (Figure).
+
+**
+
+<div align="center">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/disulfide%20bond.png" width="600">
+</div>
 
 
-
-**DISCUSSION**:
-
-References:
-
-Capriotti, E., Fariselli, P., & Casadio, R. (2005). I-Mutant2.0: predicting stability changes upon mutation from the protein sequence or structure. Nucleic Acids Res, 33, 306-310. https://doi.org/10.1093/nar/gki375
+**Conclusion**:
+In the light of comprehensive computational analysis it can be concluded that mutations in cell death associated genes FAS and FASLG may contribute to immune-inflammatory disease. Potential missense mutations in conserved regions of their transcripts are pathogenic in nature and may play a role in immune cells proliferation and disease pathogenesis. Studies on FAS and FASLG mutations could provide a better understanding of immune system disorders and pave the way for targeted therapeutics to restore apoptotic homeostasis in immune cells.
 
 
-Cheng, J., Randall, A., & Baldi, P. (2006). Prediction of protein stability changes for single‐site mutations using support vector machines. Proteins: Structure, Function, and Bioinformatics, 62(4), 1125-1132.
+**References**:
 
-Price, S., Shaw, P. A., Seitz, A., Joshi, G., Davis, J., Niemela, J. E.,…Rosenberg, P. S. (2014). Natural history of autoimmune lymphoproliferative syndrome associated with FAS gene mutations. Blood, 123(13), 1989-1999.
+1. Capriotti, E., Fariselli, P., & Casadio, R. (2005). I-Mutant2.0: predicting stability changes upon mutation from the protein sequence or structure. Nucleic Acids Res, 33, 306-310. https://doi.org/10.1093/nar/gki375
+2. Cheng, J., Randall, A., & Baldi, P. (2006). Prediction of protein stability changes for single‐site mutations using support vector machines. Proteins: Structure, Function, and Bioinformatics, 62(4), 1125-1132.
+3. Colovos, C., & Yeates, T. O. (1993). Verification of protein structures: patterns of nonbonded atomic interactions. Protein Sci, 2(9), 1511-1519.
+4. Lüthy, R., Bowie, J. U., & Eisenberg, D. (1992). Assessment of protein models with three-dimensional profiles. Nature, 356(6364), 83-85.
+5. Pejaver, V., Urresti, J., Lugo-Martinez, J., Pagel, K. A., Lin, G. N., Nam, H.-J.,…Iakoucheva, L. M. (2020). Inferring the molecular and phenotypic impact of amino acid variants with MutPred2. Nature communications, 11(1), 5918.
+6. Price, S., Shaw, P. A., Seitz, A., Joshi, G., Davis, J., Niemela, J. E.,…Rosenberg, P. S. (2014). Natural history of autoimmune lymphoproliferative syndrome associated with FAS gene mutations. Blood, 123(13), 1989-1999.
+7. Studer, R. A., Dessailly, B. H., & Orengo, C. A. (2013). Residue mutations and their impact on protein structure and function: detecting beneficial and pathogenic changes. Biochemical journal, 449(3), 581-594.
+8. Vanamee, É. S., & Faustman, D. L. (2018). Structural principles of tumor necrosis factor superfamily signaling. Science signaling, 11(511), 4910.
+9. Volpe, E., Sambucci, M., Battistini, L., & Borsellino, G. (2016). Fas–fas ligand: Checkpoint of t cell functions in multiple sclerosis. Frontiers in immunology, 7, 382.
+10. Waterhouse, A., Bertoni, M., Bienert, S., Studer, G., Tauriello, G., Gumienny, R.,…Schwede, T. (2018). SWISS-MODEL: homology modelling of protein structures and complexes. Nucleic Acids Res, 46(1), 296-303.
+11. Yariv, B., Yariv, E., Kessel, A., Masrati, G., Chorin, A. B., Martz, E.,…Ben‐Tal, N. (2023). Using evolutionary data to make sense of macromolecules with a “face‐lifted” ConSurf. Protein Science, 32(3), 4582.
 
-Pejaver, V., Urresti, J., Lugo-Martinez, J., Pagel, K. A., Lin, G. N., Nam, H.-J.,…Iakoucheva, L. M. (2020). Inferring the molecular and phenotypic impact of amino acid variants with MutPred2. Nature communications, 11(1), 5918.
-
-Studer, R. A., Dessailly, B. H., & Orengo, C. A. (2013). Residue mutations and their impact on protein structure and function: detecting beneficial and pathogenic changes. Biochemical journal, 449(3), 581-594.
-
-
-
-1. Volpe, E., Sambucci, M., Battistini, L., & Borsellino, G. (2016). Fas–fas ligand: Checkpoint of t cell functions in multiple sclerosis. Frontiers in immunology, 7, 382.
-
-2. Vanamee, É. S., & Faustman, D. L. (2018). Structural principles of tumor necrosis factor superfamily signaling. Science signaling, 11(511), 4910.
-
-Waterhouse, A., Bertoni, M., Bienert, S., Studer, G., Tauriello, G., Gumienny, R.,…Schwede, T. (2018). SWISS-MODEL: homology modelling of protein
-structures and complexes. Nucleic Acids Res, 46(1), 296-303.
-
-Yariv, B., Yariv, E., Kessel, A., Masrati, G., Chorin, A. B., Martz, E.,…Ben‐Tal, N. (2023). Using evolutionary data to make sense of macromolecules with a “face‐lifted” ConSurf. Protein Science, 32(3), 4582.
-
-Lüthy, R., Bowie, J. U., & Eisenberg, D. (1992). Assessment of protein models with three-dimensional profiles. Nature, 356(6364), 83-85.
-
-Colovos, C., & Yeates, T. O. (1993). Verification of protein structures: patterns of nonbonded atomic interactions. Protein Sci, 2(9), 1511-1519.
-
-**Researcher**
+**Author**
 Original reserach work of author Amina Ayub.
