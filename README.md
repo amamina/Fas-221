@@ -81,7 +81,7 @@ The landscape revealed the notable mutation hotspots ranging from frameshifts to
 
 A consensus based approach was applied to selectively screen variants most likely to have significant pathogenic impact on protein function. This approach led to the selection of 83 potential variants in FAS gene. To further analyze the variants selected after consensus based approach MutPred2 server was used. A total of 30 variants were reported with a high pathogenic score >0.45. Stability changes in the variants were analyzed using MUpro and I-Mutant. MUpro identified 82 variants with decreased stability, while I-Mutant showed 71 variants with decreased stability and 12 with increased stability but with low RI. A comprehensive approach was applied to screen potential variants based on results of structure alterations and stability analysis.
 
-Check [Results of MutPred2 analysis for structural alterations in FAS. MUpro and I-Mutant analysis for stability change: 05_stability & PTM.md]
+Check [Results of MutPred2 analysis for structural alterations in FAS. MUpro and I-Mutant analysis for stability change https://github.com/amamina/Fas-221/blob/main/05_stability%20%26%20PTM.md]
 
 Through stability analysis and Mutpred2 ( >0.45) predictions, a total of 48 variants were selected, excluding those with score below the threshold as well as variants located in the signal peptide region (1-25 amino acid residues). The positions of these variants were analyzed by using ConSurf server. The results predicted that these variants were located at 30 positions across the protein, all of which founded to be highly conserved. Among these 21 positions (C101, C119, C127, C85, C135, C140, C149, C157, C165, C59, C63, C73, F134, E114, G112, R250, E272, M240, D260, I259, V245) showed a score of 9 on conservation scale. Six positions (E116, T125, I262, Q276, I310, V275) had a score of 8. And 2 positions (L242, N132) scored 7 on conservation scale. These conserved positions were further analyzed to screen the most potentially deleterious substitutions among these 48 predicted. NCBI conserved domain analysis revealed that 19 of these 30 variants were located in the highly conserved domain cd10579 (ligand binding region) while the remaining variants were in the conserved death domain ; cd08316 (death domain) (Table 4.4). Position C59 was identified as conserved in the CRD1 region of FAS protein.
 
@@ -108,7 +108,7 @@ In the light of comprehensive computational analysis it can be concluded that mu
 
 **References**:
 
-1. Capriotti, E., Fariselli, P., & Casadio, R. (2005). I-Mutant2.0: predicting stability changes upon mutation from the protein sequence or structure. Nucleic Acids Res, 33, 306-310. https://doi.org/10.1093/nar/gki375
+1. Capriotti, E., Fariselli, P., & Casadio, R. (2005). I-Mutant2.0: predicting stability changes upon mutation from the protein sequence or structure. Nucleic Acids Res, 33, 306-310.
 2. Cheng, J., Randall, A., & Baldi, P. (2006). Prediction of protein stability changes for single‐site mutations using support vector machines. Proteins: Structure, Function, and Bioinformatics, 62(4), 1125-1132.
 3. Colovos, C., & Yeates, T. O. (1993). Verification of protein structures: patterns of nonbonded atomic interactions. Protein Sci, 2(9), 1511-1519.
 4. Lüthy, R., Bowie, J. U., & Eisenberg, D. (1992). Assessment of protein models with three-dimensional profiles. Nature, 356(6364), 83-85.
@@ -121,4 +121,4 @@ In the light of comprehensive computational analysis it can be concluded that mu
 11. Yariv, B., Yariv, E., Kessel, A., Masrati, G., Chorin, A. B., Martz, E.,…Ben‐Tal, N. (2023). Using evolutionary data to make sense of macromolecules with a “face‐lifted” ConSurf. Protein Science, 32(3), 4582.
 
 **Author**
-Original reserach work of author Amina Ayub.
+Amina Ayub.
