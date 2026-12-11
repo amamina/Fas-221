@@ -1,4 +1,4 @@
 Schematic flowsheet of Methodology
 <div align="center">
-  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/flowsheet.png" width="400">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/flowsheet.png" width="800">
 </div>
