@@ -21,9 +21,9 @@ LEGEND
 <div align="left">
   <img src="https://github.com/amamina/Variant-Interpretation-Algorithms/blob/main/pathogenicity%20score%20threshold.png" width="400">
 </div>
-
-
 .
+.
+
 
 <div align="center">
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_01.png" width="900">
