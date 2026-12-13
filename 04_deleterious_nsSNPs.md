@@ -22,7 +22,7 @@ LEGEND
   <img src="https://github.com/amamina/Variant-Interpretation-Algorithms/blob/main/pathogenicity%20score%20threshold.png" width="400">
 </div>
 .
-.
+
 
 
 <div align="center">
