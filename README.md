@@ -73,13 +73,13 @@ All the 392 missense variants were subjected to pathogenicity analysis using 12 
 
 
 <div align="center">
-  <img src="https://github.com/amamina/Fas-221/blob/main/Results/plots/percentage%20pathogenicityacross%20tools.png" width="600">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/plots/percentage%20pathogenicityacross%20tools.png" width="700">
 </div>
 
 
 
 <div align="center">
-  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_01.png" width="600">
+  <img src="https://github.com/amamina/Fas-221/blob/main/Results/tables/missense%20mutations_01.png" width="700">
 </div>
 
 
