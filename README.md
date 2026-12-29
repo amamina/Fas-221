@@ -95,6 +95,7 @@ The landscape revealed the notable mutation hotspots ranging from frameshifts to
   <img src="https://github.com/amamina/Fas-221/blob/main/Results/Figures/FAS%20mutaions.png" width="600">
 <br>
   <b>Mutational landscape of FAS gene</b>
+  <br>Image subject to copyright  © </b>
 </div>
 
 
