@@ -1,6 +1,13 @@
 # Fas-221
 [![Publication](https://img.shields.io/badge/Publication-Read%20Article-blue?style=for-the-badge&logo=readthedocs)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
 
+[![Journal](https://img.shields.io/badge/Journal-RJAHS-blue?style=flat-square)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
+[![Publication](https://img.shields.io/badge/Status-Published-success?style=flat-square)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
+[![Article](https://img.shields.io/badge/Research-In%20Silico-purple?style=flat-square)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
+
+
+
+
 --------------------------------------------------------------------------------------------------------------------------------------------------
 Evaluation of potential mutations in FAS gene to understand their involvement in immuno-inflammatory disorder and cancer.
 --------------------------------------------------------------------------------------------------------------------------------------------------
