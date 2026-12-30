@@ -1,6 +1,6 @@
 [![RJAHS](https://img.shields.io/badge/RJAHS-Published%20Article-1F4E79?style=flat-square)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
 
-# Fas-221
+# FAS Gene 
 [![Journal](https://img.shields.io/badge/Journal-RJAHS-blue?style=flat-square)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
 [![Publication](https://img.shields.io/badge/Status-Published-success?style=flat-square)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
 [![Article](https://img.shields.io/badge/Research-In%20Silico-purple?style=flat-square)](https://journals.riphah.edu.pk/index.php/rjahs/article/view/2871)
